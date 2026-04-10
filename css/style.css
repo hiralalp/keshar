@@ -1,9 +1,9 @@
 ﻿:root {
-    --bs-primary: #005F73 !important;
-    --bs-secondary: #0A9396 !important;
+    --bs-primary: #00afef !important;
+    --bs-secondary: #00afef !important;
     --bs-dark: #004050 !important;
     --bs-light: #E6F7F8 !important;
-    --bs-primary-rgb: 0,95,115 !important;
+    --bs-primary-rgb: 0,175,239 !important;
     --bs-secondary-rgb: 10,147,150 !important;
 }
 
@@ -83,7 +83,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
     color: #222222;
 }
 .text-secondary {
-    color: #0A9396 !important;
+    color: #00afef !important;
 }
 .unique{
     color: black;
@@ -98,7 +98,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
 
 /* end primary secondaaty */
 .btn.btn-primary {
-    background: #0A9396 !important;
+    background: #00afef !important;
     color: var(--bs-white) !important;
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
@@ -111,7 +111,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
 .btn.btn-primary:hover {
     background: #000 !important; /* Lighter shade of #07076c */
     color: #fdd835;
-    border: 1px solid #0A9396;
+    border: 1px solid #00afef;
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
     transform: translateY(-2px);
 }
@@ -121,7 +121,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
 /* Let me know if you’d like any adjustments! */
 
 .custom-btn-2{
-    background: #0A9396 !important;
+    background: #00afef !important;
     color: var(--bs-white) !important;
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
@@ -134,7 +134,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
 .custom-btn-2:hover{
     background: #000 !important; /* Lighter shade of #07076c */
     color: #fdd835;
-    /* border: 1px solid #0A9396; */
+    /* border: 1px solid #00afef; */
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
     transform: translateY(-2px);
 }
@@ -209,7 +209,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
     transform: translateY(-50%);
     margin-bottom: -8px;
     margin-right: -100px;
-    border: 1px solid #0A9396 !important;
+    border: 1px solid #00afef !important;
 }
 
 .sub-title::after {
@@ -274,7 +274,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
 
 .navbar-light .navbar-nav .nav-link:hover,
 .navbar-light .navbar-nav .nav-link.active {
-    color:#0A9396 !important;
+    color:#00afef !important;
 }
 
 .navbar-light .navbar-brand img {
@@ -463,7 +463,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
 .carousel-header .carousel .carousel-indicators li.active {
     width: 8px;
     height: 8px;
-    border: 8px solid #0A9396;
+    border: 8px solid #00afef;
 }
 
 .carousel-header .carousel-inner .carousel-item {
@@ -540,6 +540,9 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
 
 .volunteer .volunteer-img img {
     transition: 0.5s;
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
 }
 
 .volunteer .volunteer-img:hover img {
@@ -582,7 +585,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
 }
 
 .service-text a {
-    color: #308797;
+    color: #00afef;
     font-weight: 600;
     text-decoration: none;
 }
@@ -897,7 +900,7 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
 
 .footer .footer-item a:hover {
     letter-spacing: 2px;
-    color: #0A9396 !important;
+    color: #00afef !important;
 }
 
 /*** Footer End ***/
