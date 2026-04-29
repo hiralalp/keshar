@@ -892,6 +892,10 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
     transition: 0.5s;
 }
 
+.footer .footer-item a span {
+    color: #ffffff !important;
+}
+
 .footer .footer-item p,
 .footer .footer-item h6 {
     line-height: 30px;
