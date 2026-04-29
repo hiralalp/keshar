@@ -874,6 +874,19 @@ p, li, span, td, th, label, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.d
     color: var(--bs-secondary) !important;
 }
 
+/* Topbar email styling */
+.container-fluid.bg-primary a.text-muted {
+    color: #ffffff !important;
+}
+
+.container-fluid.bg-primary a.text-muted i.text-secondary {
+    color: #ffffff !important;
+}
+
+.container-fluid.bg-primary a.text-muted:hover {
+    color: #e0e0e0 !important;
+}
+
 .contact .office .office-item .office-content a.text-secondary:hover {
     color: var(--bs-primary) !important;
 }
